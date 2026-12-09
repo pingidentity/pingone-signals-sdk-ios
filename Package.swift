@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PingOneSignals",
-            url: "https://assets.pingone.com/signals/ios-sdk/5.4.0/PingOneSignals.xcframework.zip",
-            checksum: "89d5c818db6eae3bfc61c58a009c2984ba7862f55ea77dd08bef3ff879b3d0f8"),
+            url: "https://assets.pingone.com/signals/ios-sdk/5.5.0/PingOneSignals.xcframework.zip",
+            checksum: "c5eed850874ffb39cdc02c3e7afca7664f38bd1baa29a17090f4bf1204c95a90"),
     ]
 )
